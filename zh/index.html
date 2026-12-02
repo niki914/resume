@@ -225,7 +225,7 @@
                 <span class="entry-date">2023.09 – 2027.06（预计）</span>
             </div>
             <div style="margin-top: 4px; font-size: 9.45pt; text-align: justify; text-justify: inter-ideograph;">
-                主修课程：数据结构、计算机网络、计算机组成原理等。经历：CET6、蓝桥杯省二等奖、TopView 工作室负责人
+                主修课程：数据结构、计算机网络、计算机组成原理等。　　　　经历：CET6、蓝桥杯省二等奖、TopView 工作室负责人
             </div>
         </div>
     </section>
@@ -248,19 +248,19 @@
 
             <ul class="bullet-list">
                 <li>
-                    重构视频发布器智能相册 BottomSheet，采用 <b>ViewPager</b> 嵌套双层 <b>RecyclerView</b> 结构；重写父容器触摸事件分发与拦截机制，解决多层嵌套滑动冲突。
+                    重构视频发布器智能相册 BottomSheet，采用 <b>ViewPager</b> 嵌套双层 <b>RecyclerView</b> 结构。重写父容器触摸事件分发与拦截机制，解决多层嵌套滑动冲突。
                 </li>
                 <li>
                     使用 <b>ItemTouchHelper</b> 实现智能相册网格拖拽排序页，解决拖拽位移与条目删除动画之间的竞态问题。
                 </li>
                 <li>
-                    实现语音输入功能：通过状态机维护输入状态，利用 <b>EditText</b> 与 <b>Spannable</b> 实现流式文本渲染与置灰；通过接口回调解耦埋点逻辑，实现<b>依赖倒置</b>与跨功能复用。
+                    实现语音输入功能：通过状态机维护输入状态，利用 <b>EditText</b> 与 <b>Spannable</b> 实现流式文本渲染与置灰。通过接口回调解耦埋点逻辑，实现<b>依赖倒置</b>与跨功能复用。
                 </li>
                 <li>
                     排查并修复发布链路 10+ 处历史埋点，补全各入口缺失字段并修正触发时机，支撑下游分析与端侧模型训练。
                 </li>
                 <li>
-                    梳理 8 年历史的微头条发布链路并排查失败原因以提升转化率；修复流程问题，按点击、协程与网络请求等维度设计执行计数器，定位异常并通过线上埋点验证。
+                    梳理 8 年历史的微头条发布链路并排查失败原因以提升转化率。修复流程问题，按点击、协程与网络请求等维度设计执行计数器，定位异常并通过线上埋点验证。
                 </li>
                 <li>
                     交付 <b>30+ 项业务需求并修复 60+ 个缺陷</b>，包括通过请求头拦截非法请求以修复安全漏洞，以及解决新版本 Android 上因字节码插桩导致的发布链路 SDK 失效问题。
@@ -281,7 +281,7 @@
         <div class="entry">
             <div class="entry-header-row">
                 <span class="entry-title">Zafiro - 支持手机控制、Shell、Python 3、Skills 与 MCP 的 Agent</span>
-                <span class="entry-location">390+ Stars &nbsp;·&nbsp; 70+ Forks &nbsp;·&nbsp; 110K 行 Kotlin</span>
+                <span class="entry-location">400+ Stars &nbsp;·&nbsp; 70+ Forks &nbsp;·&nbsp; 110K 行 Kotlin</span>
             </div>
             <div class="entry-header-row">
         <span class="entry-subtitle">
@@ -297,16 +297,16 @@
                     在 <b>Jetpack Compose</b> 中设计统一的主题 Token 体系，支持 Liquid Glass 与 Material3/3E 风格，在分发组件样式的同时限定局部<b>重组</b>范围。
                 </li>
                 <li>
-                    基于<b>无障碍服务与 Shizuku</b> 实现 Agent 通过主屏或后台虚拟屏操控 App，涵盖视图树构建、虚拟屏管理与事件注入，并抽象解耦双屏实现；暴露为 MCP 后，支持 Coding Agent 直接<b>经由应用本体完成真机测试</b>。
+                    基于<b>无障碍服务与 Shizuku</b> 实现 Agent 通过主屏或后台虚拟屏操控 App，涵盖视图树构建、虚拟屏管理与事件注入，并抽象解耦为独立实现。暴露为 MCP 后，支持 Coding Agent 直接<b>经由应用本体完成真机测试</b>。
                 </li>
                 <li>
                     基于 LSPosed 实现小布助手换源，通过轻量 <b>Binder IPC</b> 与宿主通信，将模型请求与数据持久化留在主进程。
                 </li>
                 <li>
-                    参考 Pi 实现 Agent 运行时，基于 <b>OkHttp</b> 与<b>协程</b>完成分层多协议抽象、<b>持久化存储</b>与模型热切换；集成 <b>MCP</b>，支持生命周期 Hook、异步工具调用与上下文压缩。
+                    参考 Pi 实现 Agent 运行时，基于 <b>OkHttp</b> 与<b>协程</b>完成分层多协议抽象、<b>持久化存储</b>与模型热切换。集成 <b>MCP</b>，支持生命周期 Hook、异步工具调用与上下文压缩。
                 </li>
                 <li>
-                    基于 <b>Cloudflare</b> 搭建匿名数据上报，追踪日均 300+ 活跃设备的对话成功率、异常分布与版本覆盖以辅助迭代；采用多模块 <b>MVI</b> 架构维护代码库，通过 <b>Git Hooks</b> 约束提交规范，维持 Codacy A 级评级。
+                    基于 <b>Cloudflare</b> 搭建匿名数据上报，追踪日均 300+ 活跃设备的对话成功率、异常分布与版本覆盖以辅助迭代。采用多模块 <b>MVI</b> 架构维护代码库，通过 <b>Git Hooks</b> 约束提交规范，维持 Codacy A 级评级。
                 </li>
                 <li>
                     博客：<a href="https://houman-dang.vercel.app/#blogs" target="_blank">houman-dang.vercel.app/#blogs</a> &nbsp;·&nbsp; 源码：<a href="https://github.com/niki914/zafiro/blob/main/ui-kit/src/main/java/com/niki914/uikit/dialog/ZafiroDialog.kt" target="_blank">ZafiroDialog.kt</a>、<a href="https://github.com/niki914/zafiro/blob/main/business/screen/src/main/java/com/niki914/zafiro/api/screen/Screen.kt" target="_blank">Screen.kt</a>、<a href="https://github.com/niki914/zafiro/blob/main/business/permission/src/main/kotlin/com/niki914/zafiro/business/permission/PermissionManager.kt" target="_blank">PermissionManager.kt</a>、<a href="https://github.com/niki914/zafiro/blob/main/business/api/src/main/java/com/niki914/zafiro/api/Agent.kt" target="_blank">Agent.kt</a>、<a href="https://github.com/niki914/zafiro/blob/main/libs/okia/src/main/java/com/niki914/okia/Okia.kt" target="_blank">Okia.kt</a>
